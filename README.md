@@ -1,17 +1,4 @@
 # Firmware ESP32 — Monitor de Calidad de Agua
-
-Firmware para el nodo de sensado del proyecto **Monitor de Calidad de Agua** (Grupo 6,
-UNMSM, curso Internet de las Cosas). Lee de forma asíncrona 3 sensores reales, publica
-a AWS IoT Core y transmite en vivo a una app React Native **solo para visualización**.
-
-> **Cambio importante respecto a la versión anterior:** se eliminó por completo la
-> lógica de "override" que permitía a la app forzar humedad/turbidez/pH vía WebSocket.
-> Ya no existe simulación de ningún parámetro: los 3 valores (temperatura, turbidez, pH)
-> se leen de hardware real. El WebSocket quedó como **canal de solo lectura** (la app
-> puede ver los datos, pero ya no puede escribirlos).
-
----
-
 ## 1. Sensores utilizados
 
 | Sensor | Parámetro | Interfaz | Pin | Rango físico válido | Umbral de alerta |
